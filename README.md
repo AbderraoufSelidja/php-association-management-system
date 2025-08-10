@@ -55,7 +55,6 @@ The platform provides:
   - Partner offer statistics(usages).
   ![Screenshot 18](./assets/imgs/18.png)
   ![Screenshot 19](./assets/imgs/19.png)
-  ![Screenshot 19](./assets/imgs/19.png)
   ![Screenshot 20](./assets/imgs/20.png)
   ![Screenshot 21](./assets/imgs/21.png)
   ![Screenshot 25](./assets/imgs/25.png)
@@ -69,6 +68,9 @@ The platform provides:
 - **Donations & Volunteering Management**
   - Validate or Reject new donations.
   ![Screenshot 26](./assets/imgs/26.png)
-- **Notifications & Announcements**
-  - Create notifications for members.
-  - Schedule event reminders.
+
+## Technologies Used
+- **Frontend:** HTML5, CSS3, JavaScript, jQuery, AJAX
+- **Backend:** PHP (MVC architecture)
+- **Database:** MySQL
+- **Other Tools:** QR Code generation, file uploads
